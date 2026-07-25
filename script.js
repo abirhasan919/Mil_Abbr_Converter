@@ -3065,7 +3065,6 @@ const abbreviations = {
 "close air support":"CAS",
 "command and control":"C2",
 "command, control and communication":"C3",
-"center of gravity":"CG",
 "command, control, communication and intelligence":"C3I",
 "command, control, communication, computers and intelligence":"C4I",
 "communication centre":"COMOCEN",
