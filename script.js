@@ -1832,7 +1832,6 @@ const abbreviations = {
 "compensatory chance":"CC",
 "casualty collection point":"CCP",
 "casualty collection post":"CCP",
-"centre of gravity":"CG",
 "guided missile cruiser":"CG",
 "chief instructor":"CI",
 "counter insurgency":"CI",
