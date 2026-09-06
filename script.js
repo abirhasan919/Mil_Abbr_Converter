@@ -3186,7 +3186,8 @@ const abbreviations = {
 "visual reconnaissance":"VR",
 "vertical/short take off and landing":"V/STOL",
 "weapons free zone":"WFZ",
-"warning order":"WNGO"
+"warning order":"WNGO",
+"person":"pers"
 };
 
 function escapeRegex(text){
