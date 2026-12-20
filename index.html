@@ -16,15 +16,16 @@
     <div class="header">
         <div>
             <h1>Military Abbreviation Converter</h1>
-            <p>According to JSSDM 2022.</p>
+            <p>JSSDM 2022 dictionary · v2.0</p>
         </div>
 
-        <a href="https://mil-abbr-abir-919.workspace-422648.chatgpt.site/MilAbbr-1.0.apk" download="MilAbbr-1.0.apk" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border-radius:6px;background:#166534;color:#fff;text-decoration:none;font:700 14px Arial,sans-serif">↓ Download APK (Android · 6.3 MB)</a>
+        <a href="https://mil-abbr-abir-919.workspace-422648.chatgpt.site/MilAbbr-2.0.apk" download="MilAbbr-2.0.apk" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border-radius:6px;background:#166534;color:#fff;text-decoration:none;font:700 14px Arial,sans-serif">↓ Download APK (Android · v2.0)</a>
         <button type="button" class="toggle-btn" onclick="toggleMode()">Light / Dark Mode</button>
     </div>
 
 
-    <div class="card">
+    <div style="margin:10px 0 14px;padding:12px;border:1px solid var(--border,#bbb);border-radius:10px;font-size:14px;line-height:1.55"><label style="display:flex;align-items:center;gap:9px;cursor:pointer;font-weight:700"><input type="checkbox" id="extraForms" checked style="width:19px;height:19px;flex:none"> Include suggested word forms</label>1,226 extra forms are unverified against JSSDM 2022. Tap ↺ to change a result or keep the original. Turn off for the original dictionary.</div>
+<div class="card">
         <h2>Abbreviation Search</h2>
         <div class="search-row">
             <input type="text" id="abbrSearch" placeholder="Search word or abbreviation..." oninput="searchAbbreviation()">
@@ -92,5 +93,6 @@
 
 <script src="./script.js"></script>
 
+<script src="./forms-v2.js"></script>
 </body>
 </html>
